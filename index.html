@@ -1,0 +1,354 @@
+
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#ffffff">
+  <meta name="description" content="Samsung Store — Samsung Galaxy smartfonlari va aksessuarlari.">
+  <title>SAMSUNG STORE | Premium Technology</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="./style.css">
+  <link rel="stylesheet" href="./responsive.css">
+</head>
+
+<body>
+
+  <div class="intro" id="intro">
+    <div class="intro-logo">Teleshop</div>
+    <div class="intro-line"></div>
+  </div>
+
+  <header class="header" id="header">
+    <nav class="navbar container">
+
+      <a href="#home" class="logo">Tele shop</a>
+
+      <button class="menu-toggle" id="menuToggle" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+
+      <div class="nav-links" id="navLinks">
+        <a href="#home" data-i18n="home">Bosh sahifa</a>
+        <a href="#smartphones" data-i18n="phones">Smartfonlar</a>
+        <a href="#galaxy-s">Galaxy S</a>
+        <a href="#galaxy-z">Galaxy Z</a>
+        <a href="#galaxy-a">Galaxy A</a>
+        <a href="#about" data-i18n="about">Biz haqimizda</a>
+      </div>
+
+      <div class="nav-actions">
+        <button class="icon-btn" id="searchToggle" aria-label="Qidiruv">⌕</button>
+        <button class="icon-btn cart-button" id="cartToggle" aria-label="Savatcha">
+          ♧ <span id="cartCount">0</span>
+        </button>
+        <button class="icon-btn" id="profileToggle" aria-label="Profil">♙</button>
+        <button class="icon-btn" id="themeToggle" aria-label="Mavzuni almashtirish">☾</button>
+
+        <select id="languageSelect" aria-label="Til">
+          <option value="uz">UZ</option>
+          <option value="ru">RU</option>
+          <option value="en">EN</option>
+        </select>
+      </div>
+
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- SEARCH -->
+    <section class="search-panel container" id="searchPanel">
+      <input type="search" id="searchInput"
+        placeholder="Samsung modelini qidiring...">
+      <button id="searchClose" class="close-btn">✕</button>
+    </section>
+
+    <!-- HERO CAROUSEL -->
+    <section class="hero" id="home">
+
+      <div class="hero-slides" id="heroSlides">
+
+        <article class="hero-slide active">
+          <div class="hero-content">
+            <span class="eyebrow">SAMSUNG GALAXY</span>
+            <h1>Galaxy S26 Ultra</h1>
+            <p>Kelajak texnologiyasi. Bugun siz bilan.</p>
+            <a href="#galaxy-s" class="primary-btn" data-i18n="discover">
+              Batafsil ko‘rish
+            </a>
+          </div>
+          <div class="hero-image">
+            <img src="https://images.unsplash.com/photo-1592899677977-9c10ca588bbd?w=900"
+              alt="Premium smartphone">
+          </div>
+        </article>
+
+        <article class="hero-slide">
+          <div class="hero-content">
+            <span class="eyebrow">GALAXY Z SERIES</span>
+            <h1>Galaxy Z Fold7</h1>
+            <p>Yangi avlod buklanadigan texnologiya.</p>
+            <a href="#galaxy-z" class="primary-btn" data-i18n="discover">
+              Batafsil ko‘rish
+            </a>
+          </div>
+          <div class="hero-image">
+            <img src="https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?w=900"
+              alt="Foldable smartphone">
+          </div>
+        </article>
+
+        <article class="hero-slide">
+          <div class="hero-content">
+            <span class="eyebrow">GALAXY A SERIES</span>
+            <h1>Galaxy A56</h1>
+            <p>Har kuni uchun ajoyib imkoniyatlar.</p>
+            <a href="#galaxy-a" class="primary-btn" data-i18n="discover">
+              Batafsil ko‘rish
+            </a>
+          </div>
+          <div class="hero-image">
+            <img src="https://images.unsplash.com/photo-1598327105666-5b89351aff97?w=900"
+              alt="Modern smartphone">
+          </div>
+        </article>
+
+      </div>
+
+      <button class="slider-arrow prev" id="prevSlide" aria-label="Oldingi">‹</button>
+      <button class="slider-arrow next" id="nextSlide" aria-label="Keyingi">›</button>
+      <div class="slider-dots" id="sliderDots"></div>
+
+    </section>
+
+    <!-- ADVANTAGES -->
+    <section class="advantages container">
+      <div class="advantage">
+        <span>✦</span>
+        <h3 data-i18n="quality">Premium sifat</h3>
+        <p data-i18n="qualityText">Zamonaviy texnologiyalar</p>
+      </div>
+      <div class="advantage">
+        <span>◇</span>
+        <h3 data-i18n="delivery">Qulay xarid</h3>
+        <p data-i18n="deliveryText">Telegram orqali buyurtma</p>
+      </div>
+      <div class="advantage">
+        <span>✓</span>
+        <h3 data-i18n="support">Yordam xizmati</h3>
+        <p data-i18n="supportText">Siz uchun doimo tayyormiz</p>
+      </div>
+    </section>
+
+    <!-- CATALOG -->
+    <section class="catalog container" id="smartphones">
+
+      <div class="section-heading">
+        <span class="eyebrow">DISCOVER GALAXY</span>
+        <h2 data-i18n="catalog">Samsung kolleksiyasi</h2>
+        <p data-i18n="catalogText">O‘zingizga mos Galaxy smartfonini tanlang.</p>
+      </div>
+
+      <div class="filter-area">
+
+        <input type="search" id="catalogSearch"
+          placeholder="Model, rang yoki xotira bo‘yicha qidirish...">
+
+        <select id="seriesFilter">
+          <option value="all">Barcha seriyalar</option>
+          <option value="S">Galaxy S</option>
+          <option value="Z">Galaxy Z</option>
+          <option value="A">Galaxy A</option>
+          <option value="M">Galaxy M</option>
+        </select>
+
+        <select id="colorFilter">
+          <option value="all">Barcha ranglar</option>
+          <option value="Black">Black</option>
+          <option value="White">White</option>
+          <option value="Blue">Blue</option>
+          <option value="Silver">Silver</option>
+          <option value="Gray">Gray</option>
+          <option value="Violet">Violet</option>
+        </select>
+
+        <select id="storageFilter">
+          <option value="all">Barcha xotiralar</option>
+          <option value="128">128 GB</option>
+          <option value="256">256 GB</option>
+          <option value="512">512 GB</option>
+          <option value="1024">1 TB</option>
+        </select>
+
+        <select id="sortFilter">
+          <option value="default">Saralash</option>
+          <option value="low">Arzonidan qimmatiga</option>
+          <option value="high">Qimmatidan arzoniga</option>
+          <option value="name">Nom bo‘yicha</option>
+        </select>
+
+      </div>
+
+      <div class="result-info">
+        <span id="resultCount">0 ta mahsulot</span>
+        <button id="resetFilters">Filtrlarni tozalash</button>
+      </div>
+
+      <section class="product-section" id="galaxy-s">
+        <div class="category-title">
+          <h2>Galaxy S Series</h2>
+          <span>Flagship smartphones</span>
+        </div>
+        <div class="product-grid" id="grid-S"></div>
+      </section>
+
+      <section class="product-section" id="galaxy-z">
+        <div class="category-title">
+          <h2>Galaxy Z Series</h2>
+          <span>Foldable innovation</span>
+        </div>
+        <div class="product-grid" id="grid-Z"></div>
+      </section>
+
+      <section class="product-section" id="galaxy-a">
+        <div class="category-title">
+          <h2>Galaxy A Series</h2>
+          <span>Awesome for everyone</span>
+        </div>
+        <div class="product-grid" id="grid-A"></div>
+      </section>
+
+      <section class="product-section" id="galaxy-m">
+        <div class="category-title">
+          <h2>Galaxy M Series</h2>
+          <span>More power</span>
+        </div>
+        <div class="product-grid" id="grid-M"></div>
+      </section>
+
+      <div class="empty-state" id="emptyState">
+        <h3>Mahsulot topilmadi</h3>
+        <p>Boshqa model yoki filtrni sinab ko‘ring.</p>
+      </div>
+
+    </section>
+
+    <!-- ABOUT -->
+    <section class="about-section" id="about">
+      <div class="container about-content">
+        <span class="eyebrow">ABOUT SAMSUNG STORE</span>
+        <h2 data-i18n="aboutTitle">Texnologiya yangi darajada.</h2>
+        <p data-i18n="aboutText">
+          Samsung Store — zamonaviy Galaxy qurilmalarini tanlash
+          va ular bilan tanishish uchun yaratilgan onlayn do‘kon.
+        </p>
+        <a href="#smartphones" class="primary-btn" data-i18n="shopNow">
+          Xarid qilish
+        </a>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer-grid">
+
+      <div>
+        <h2 class="logo">SAMSUNG</h2>
+        <p>Technology that inspires the world.</p>
+      </div>
+
+      <div>
+        <h3 data-i18n="navigation">Navigatsiya</h3>
+        <a href="#home" data-i18n="home">Bosh sahifa</a>
+        <a href="#smartphones" data-i18n="phones">Smartfonlar</a>
+        <a href="#about" data-i18n="about">Biz haqimizda</a>
+      </div>
+
+      <div>
+        <h3 data-i18n="contact">Bog‘lanish</h3>
+        <a href="tel:+998916101111">+998 91 610 11 11</a>
+        <a href="tel:+998906102222">+998 90 610 22 22</a>
+        <a href="tel:+998936103333">+998 93 610 33 33</a>
+      </div>
+
+      <div>
+        <h3>Social Media</h3>
+        <a href="https://t.me/muhammadayub_011" target="_blank">Telegram</a>
+        <a href="https://www.instagram.com/" target="_blank">Instagram</a>
+        <a href="https://www.samsung.com/" target="_blank">Samsung Official</a>
+      </div>
+
+    </div>
+
+    <div class="footer-bottom">
+      © 2026 SAMSUNG STORE. All rights reserved.
+      <p>Independent demo store. Not affiliated with Samsung Electronics.</p>
+    </div>
+  </footer>
+
+  <!-- CART DRAWER -->
+  <div class="overlay" id="cartOverlay"></div>
+  <aside class="drawer" id="cartDrawer">
+    <div class="drawer-header">
+      <h2 data-i18n="cart">Savatcha</h2>
+      <button class="close-btn" id="cartClose">✕</button>
+    </div>
+    <div id="cartItems" class="cart-items"></div>
+    <div class="cart-total">
+      <span data-i18n="total">Jami:</span>
+      <strong id="cartTotal">0 so‘m</strong>
+    </div>
+    <button class="primary-btn full-btn" id="checkoutBtn" data-i18n="checkout">
+      Buyurtma berish
+    </button>
+  </aside>
+
+  <!-- PRODUCT MODAL -->
+  <div class="modal-overlay" id="productModal">
+    <div class="modal-box">
+      <button class="close-btn modal-close" id="productModalClose">✕</button>
+      <div id="productModalContent"></div>
+    </div>
+  </div>
+
+  <!-- PROFILE MODAL -->
+  <div class="modal-overlay" id="profileModal">
+    <div class="modal-box profile-box">
+      <button class="close-btn modal-close" id="profileClose">✕</button>
+      <h2 data-i18n="profile">Shaxsiy profil</h2>
+
+      <div id="profileForm">
+        <label data-i18n="name">Ismingiz</label>
+        <input type="text" id="userName" placeholder="Ismingiz">
+
+        <label data-i18n="phone">Telefon raqamingiz</label>
+        <input type="tel" id="userPhone" placeholder="+998">
+
+        <button class="primary-btn full-btn" id="registerBtn"
+          data-i18n="register">Ro‘yxatdan o‘tish</button>
+      </div>
+
+      <div id="profileInfo" hidden>
+        <h3 id="savedName"></h3>
+        <p id="savedPhone"></p>
+        <button class="secondary-btn full-btn" id="logoutBtn"
+          data-i18n="logout">Chiqish</button>
+      </div>
+
+      <p class="demo-notice" data-i18n="demo">
+        Bu demo profil. Haqiqiy akkaunt server orqali yaratilmaydi.
+      </p>
+    </div>
+  </div>
+
+  <!-- SCRIPTS -->
+  <script src="./app.js"></script>
+</body>
+</html>
